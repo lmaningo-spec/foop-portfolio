@@ -10,27 +10,26 @@
 
 ## About Me
 
-Hi! I'm **Lance**. I hope to still take computer science as a course. Or if that doesn't work out, I would also take engineering if I find joy in it too.
+Hi! I'm **Lance**. I hope to still take computer science as a course. Or if that doesn't work out, I would also take data engineering if I find joy in it too.
 
 ---
 
 ## My Programs
 
-| Folder | Hurtado tile | .
+| Folder | Hurtado tile | …
 |---|---|---|
-| [01-Java-Basics](01-Java-Basics) | Maningo1
-| [02-Control-Structures](02-Control-Structures) | Maningo2
-| [03-Methods-and-Arrays](03-Methods-and-Arrays) |Maningo3
-| [04-Classes-and-Objects](04-Classes-and-Objects) | Maningo4
-| [05-Inheritance](05-Inheritance) | Maningo5
+| [01-Java-Basics](01-Java-Basics) | Topic 1
+| [02-Control-Structures](02-Control-Structures) | Topic 2
+| [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3
+| [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4
+| [05-Inheritance](05-Inheritance) | Topic 5
 
 ---
 
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was exciting
-Now, programming for me is different
+Before this strand, I thought programming was exciting. Now, programming for me is different in the sense that I don't find it as exciting when using a different programming language.
 
 ### The program I'm proudest of
 Maningo5
@@ -38,7 +37,7 @@ Maningo5
 ### The program that almost made me give up
 Maningo5
 
-It was confusing trying to figure out inheritance
+It was confusing trying to figure out inheritance.
 
 ## What I Learned in Each Topic
 
