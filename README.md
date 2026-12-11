@@ -1,4 +1,4 @@
-# [Your Full Name]: FOOP Portfolio
+# [Lance Gregory P. Maningo]: FOOP Portfolio
 
 > One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
 
